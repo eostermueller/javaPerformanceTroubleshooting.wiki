@@ -56,13 +56,12 @@ This table details what you need running each each of the 3 or 4 terminal/comman
 | 4| none | none | Used for checking things out, like using JAVA_HoME/bin/jps to confirm which java processes are running ||
 
 
-Notes about running the tests
+Notes about running the tests:
 
-1. The 00_warmup folder has just one "load\*" script.  But the other numbered folders (01, 02, 05, 06, 07) have a few "load\*" scripts.  Look for the 'readme-??.txt' files that ask a few questions about the performance differences between the multiple load\* scripts in a single numbered folder.
-2. Once you start the H2 db with 'db/startDb.sh', just leave it running until the next time you shut down your machine.  This is window 1 in the table above.
-3. Start the Spring Boot Jetty server (window 2, above).  'cd' to a numbered folder, say 02, and start the .war file with ./startPsWar-02.sh.  Wait for the startup to complete:
+1. Once you start the H2 db with 'db/startDb.sh', just leave it running until the next time you shut down your machine.  This is window 1 in the table above.
+2. Start the Spring Boot Jetty server (window 2, above).  'cd' to a numbered folder, say 02, and start the .war file with ./startPsWar-02.sh.  Wait for the startup to complete:
   <pre><code>
   2016-06-06 02:34:55.128  INFO 97318 --- [           main] c.g.e.perfSandbox.PerformanceSandboxApp  : Started PerformanceSandboxApp in 9.013 seconds (JVM running for 9.576)
   </code></pre>
 
-4. In window 3, test out the different load\* scripts.  The 02 folder has two of them, load-02a.sh and load-02b.sh.  Run one of them for a minute or so.  Use Ctrl+C to stop it.  Run the other.  Compare performance and answer the questions in the 02/readme-02.txt file. 
+3. In window 3, test out the different load\* scripts.  The 02 folder has two of them, load-02a.sh and load-02b.sh.  Run one of them for a minute or so.  Use Ctrl+C to stop it.  Run the other.  Compare performance and answer the questions in the 02/readme-02.txt file. 
