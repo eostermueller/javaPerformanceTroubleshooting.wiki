@@ -1,11 +1,7 @@
-# perfSandbox
-Live Demonstrations of Java Performance Problems
-
-
 # Install Instructions
 
 ## Step 0: Supported Platforms
-These Performance examples should run on any platform.  Only MacOs has been tested at this time.
+These Performance examples should run on any platform.  Only MacOS has been tested at this time.  MS-Windows script support coming soon.
 
 ## Step 1: Install Prerequisites
 1. Install JDK 1.8 or greater.
