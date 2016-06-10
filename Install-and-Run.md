@@ -57,7 +57,7 @@ This table details what you need running each each of the 3 or 4 terminal/comman
 
 
 Notes about running the tests
-1. The 00_warmup folder has just one "load*.sh" script.  But the other numbered folders (01, 02, 05 etc...) have a few "load*.sh" files.  Look for the 'readme-??.txt' files that ask a few questions about the performance problems.
+1. The 00_warmup folder has just one "load*.sh" script.  But the other numbered folders (01, 02, 05, 06, 07) have a few "load\*.sh" files.  Look for the 'readme-??.txt' files that ask a few questions about the performance differences between the multiple load\*.sh scripts in a single numbered folder.
 2. What to start/restart and when:
   1. Once you start the H2 db with 'db/startDb.sh', just leave it running until the next time you shut down your machine.
   2. 'cd' to a numbered folder, say 02, and start the .war file with ./startPsWar-02.sh.  Wait for the startup to complete:
