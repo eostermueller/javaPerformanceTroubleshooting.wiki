@@ -46,7 +46,7 @@ These Performance examples should run on any platform.  Only MacOS has been test
 
 Any time you restart the DB, you need to run the "00_warmup" test.  You will need 3 or 4 command prompts to run each sandbox test.  Optionally,  use [tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux") for mac/linux to create 4 ssh windows in a single osx "Terminal" instance.
 
-
+This table details what you need running each each of the 3 or 4 terminal/command prompt/console windows:
 
 | | script | description | notes | to stop the process |
 |---|---|---|---|---|
