@@ -14,24 +14,25 @@ These Performance examples should run on any platform.  Only MacOS has been test
   <p>
 [Step 2 Screencast](http://g.recordit.co/yb8Otyglc2.gif "Animated GIF of install" target="_blank")  
 
-1. Clone or download the repo from github.com:  https://github.com/eostermueller/perfSandbox
-2. Build the war file
+1. Clone the repo from github.com:  https://github.com/eostermueller/perfSandbox (or download and unzip).
+2. PS_HOME.  The folder with README.md will be referred to as PS_HOME.  The bin, warProject and db folders are siblings f README.md.
+3. Build the war file
 
   <pre>
-  cd warProject
+  cd $PS_HOME/warProject
   mvn clean package
   </pre>
   ...and be sure to look for the "[INFO] BUILD SUCCESS" message and look for the output war file:
   <pre>
-  warProject/target/perfSandbox.war
+  $PS_HOME/warProject/target/perfSandbox.war
   </pre>
   
 ## Step 3: Configure Environment / Install and Load Database.
   <p>
 [Step 3 Screencast](http://g.recordit.co/V7vOn5fR1J.gif "Animated GIF of install" target="_blank")  
 
-1. Edit the "bin/setenv.sh" / add JMETER_HOME and JAVA_HOME locations.
-2. Download the latest H2 .zip file (http://www.h2database.com/h2-2016-05-26.zip) to the db folder. 
+1. Edit the "$PS_HOME/bin/setenv.sh" and add JMETER_HOME and JAVA_HOME locations.
+2. Download the latest H2 .zip file (http://www.h2database.com/h2-2016-05-26.zip) to the $PS_HOME/db folder. 
 3. cd to the db folder and unzip the file.
 4. chmod +x *.sh and start the database:  ./startDb.sh
 5. While still in the 'db' folder, run "./loadDb.sh" to populate the H2 database. This script will take a few minutes to run, depending on your hardware.  
