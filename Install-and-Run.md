@@ -61,11 +61,13 @@ This table details what you need running in each of the 4 prompts:
 
 ## Comparing Performance
 Here is an example with sandbox 02.  
-In prompt 1, start the db. In prompts 2 & 3, 'cd' to the 02 folder.  
-In prompt 2, run startPsWar-02.sh.  Wait till it starts, then run load-02a.sh in prompt 3.
-Let it run for a minute or so and get a feel for the performance.
-Ctrl+C out of it, and run the other load script -- load-02a.sh.
-Answer the questions in the 02/readme-02.txt file. 
+
+1. In prompt 1, start the db. 
+2. In prompts 2 & 3, 'cd' to the 02 folder.  
+3. In prompt 2, run startPsWar-02.sh.  Wait till it starts
+4. Run load-02a.sh in prompt 3. Let it run for a minute or so and get a feel for the performance.
+5. In prompt 3, use Ctrl+C to stop applying load, and run the other load script -- load-02a.sh.
+6. Answer the questions in the 02/readme-02.txt file. 
 
 Here is a magic decoder ring to decipher the performance gobbledygook:
 The text __'10s = 26368.9/s'__ means that in the last 10 seconds, throughput was 26,368.9 requests per second.  That's fast.
