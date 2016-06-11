@@ -86,4 +86,4 @@ Other notes:
 
 1. Once you start the H2 db with 'db/startDb.sh', just leave it running until the next time you shut down your machine.  This is window 1 in the table above.  If you restart the db, also rerun the 00_warmup for about 3 min.
 2. The startPsWar\*.sh files all listen on the same port.  This will keep you from accidentally starting two war files at the same time.  The war file is started when it displays __"Started PerformanceSandboxApp in 9.013 seconds"__
-3. If there are any errors, there is a setup issue.  Tests should always have this:  __Err:     0 (0.00%)__
+3. If there are any errors, there is a setup issue.  The output of the "./load\*.sh" scripts must always have this:  __Err:     0 (0.00%)__
