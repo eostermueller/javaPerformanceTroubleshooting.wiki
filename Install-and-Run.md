@@ -49,17 +49,6 @@ loadDb.sh will create 200mb of data in the db/data folder.  To change the locati
 
 You will need 4 command prompts to run each sandbox test.  [Tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux") for mac/linux is software with incredible magical powers.  Consider using it to manage all of these prompts.
 
-This table details what you need running in each of the 4 prompts:
-
-| | script | description | notes | to stop the process |
-|---|---|---|---|---|
-| 1| ./db/startDb.sh | H2 DB | This same process must be started for all sandboxes (00_warmup, 01, 02, etc...) | Use Ctrl+C |
-| 2| 00_warmup/startPsWar-warmup.sh | Spring Boot Jetty Web Server | Startup Script specific to the 00_warmup sandbox | Use Ctrl+C |
-| 3| 00_warmup/load-00-warmup.sh | JMeter load (via cmd line) | Load script specific to the 00_warmup sandbx | Use Ctrl+C |
-| 4| none | none | Used for checking things out, like using JAVA_HOME/bin/jps to confirm which java processes are running ||
-
-
-## Comparing Performance
 This example shows how to compare the performance of the two tests (a & b) in sandbox 02.
 
 1. In prompt 1, start the db. 
@@ -78,6 +67,18 @@ The text
 10s = 26368.9/s
 ```
 ...means that in the last 10 seconds, throughput was 26,368.9 requests per second.  That's fast.  Avg/Min/Max are in ms.  
+
+## Reference
+This reference shows the processes that run in each of the four prompts.
+Again, 02 is used an an example.
+| | script | description | notes | to stop the process |
+|---|---|---|---|---|
+| 1| ./db/startDb.sh | H2 DB | This same process must be started for all sandboxes (00_warmup, 01, 02, etc...) | Use Ctrl+C |
+| 2| 02/startPsWar-02.sh | Spring Boot Jetty Web Server | Startup Script specific to the 00_warmup sandbox | Use Ctrl+C |
+| 3| 02/load-02?.sh | JMeter load (via cmd line) | Load script specific to the 00_warmup sandbx | Use Ctrl+C |
+| 4| none | none | Used for checking things out, like using JAVA_HOME/bin/jps to confirm which java processes are running ||
+
+
 
 
 Other notes:
