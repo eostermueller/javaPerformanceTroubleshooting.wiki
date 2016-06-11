@@ -71,6 +71,7 @@ The text
 ## Reference
 This reference shows the processes that run in each of the four prompts.
 Again, 02 is used an an example.
+
 | | script | description | notes | to stop the process |
 |---|---|---|---|---|
 | 1| ./db/startDb.sh | H2 DB | This same process must be started for all sandboxes (00_warmup, 01, 02, etc...) | Use Ctrl+C |
