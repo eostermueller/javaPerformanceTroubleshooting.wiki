@@ -1,6 +1,6 @@
 This page shows you how to install and run live demonstrations of Java performance problems -- currently there are 5 of them:  01, 02, 05, 06, and 07.
-For example, sandbox 01 has two "load\*.sh" files.  Run them one at a time and compare their performance.
-The readme\*.txt in each sandbox offers some clues.
+Each sandbox has two "load\*.sh" files (although 07 has more).  Run them one at a time and compare their performance.
+The readme-0?.txt file in each sandbox offers some clues.
 
 ## Step 0: Supported Platforms
 These Performance examples should run on any platform.  Only MacOS has been tested at this time.  MS-Windows script support coming soon.
