@@ -59,12 +59,21 @@ This table details what you need running in each of the 4 prompts:
 | 4| none | none | Used for checking things out, like using JAVA_HOME/bin/jps to confirm which java processes are running ||
 
 
-Notes about running the tests:
+## Comparing Performance
+Here is an example with sandbox 02.  
+In prompt 1, start the db. In prompts 2 & 3, 'cd' to the 02 folder.  
+In prompt 2, run startPsWar-02.sh.  Wait till it starts, then run load-02a.sh in prompt 3.
+Let it run for a minute or so and get a feel for the performance.
+Ctrl+C out of it, and run the other load script -- load-02a.sh.
+Answer the questions in the 02/readme-02.txt file. 
 
+Here is a magic decoder ring to decipher the performance gobbledygook:
+The text __'10s = 26368.9/s'__ means that in the last 10 seconds, throughput was 26,368.9 requests per second.  That's fast.
+<pre>
+summary + 263689 in    10s = 26368.9/s Avg:     0 Min:     0 Max:    73 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+</pre>
+
+
+Other notes:
 1. Once you start the H2 db with 'db/startDb.sh', just leave it running until the next time you shut down your machine.  This is window 1 in the table above.  If you restart the db, also rerun the 00_warmup for about 3 min.
-2. Start the Spring Boot Jetty server (window 2, above).  'cd' to a numbered folder, say 02, and start the .war file with ./startPsWar-02.sh.  Each sandbox (aka, each numbered folder) has its own start\* script.  It is easy to forget to restart when switching folders!  Wait for the startup to complete before running the load\* script:
-  <pre><code>
-  2016-06-06 02:34:55.128  INFO 97318 --- [           main] c.g.e.perfSandbox.PerformanceSandboxApp  : Started PerformanceSandboxApp in 9.013 seconds (JVM running for 9.576)
-  </code></pre>
-
-3. In window 3, test out the different load\* scripts.  The 02 folder has two of them, load-02a.sh and load-02b.sh.  Run one of them for a minute or so.  Use Ctrl+C to stop it.  Run the other.  Compare performance and answer the questions in the 02/readme-02.txt file. 
+2. The startPsWar\*.sh files all listen on the same port.  This will keep you from accidentally starting two war files at the same time.  The war file is started when it displays __"Started PerformanceSandboxApp in 9.013 seconds"__
