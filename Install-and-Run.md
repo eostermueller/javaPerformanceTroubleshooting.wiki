@@ -51,7 +51,7 @@ You will need 4 command prompts to run each sandbox test.  The 'Reference' table
 
 This example shows how to compare the performance of the two tests (a & b) in sandbox 02.
 
-1. In prompt 1, start the db. 
+1. In prompt 1, start the db....might already be started from above.
 2. In prompts 2 & 3, 'cd' to the 02 folder.  
 3. In prompt 2, run ./startPsWar-02.sh.  Wait till it starts
 4. Run ./load-02a.sh in prompt 3. Let it run for a minute or so and get a feel for the performance, then use Ctrl+C t stop it.
@@ -70,7 +70,7 @@ The text
 
 ## Reference
 This reference shows the processes that run in each of the four prompts.
-Again, 02 is used an an example.
+Again, sandbox 02 is used an an example.
 
 | | script | description | notes | to stop the process |
 |---|---|---|---|---|
