@@ -66,16 +66,21 @@ Here is an example with sandbox 02.
 2. In prompts 2 & 3, 'cd' to the 02 folder.  
 3. In prompt 2, run startPsWar-02.sh.  Wait till it starts
 4. Run load-02a.sh in prompt 3. Let it run for a minute or so and get a feel for the performance.
-5. In prompt 3, use Ctrl+C to stop applying load, and run the other load script -- load-02a.sh.
+5. In prompt 3, use Ctrl+C to stop applying load, and run the other load script -- load-02a.sh -- and see if it performance better or worse.
 6. Answer the questions in the 02/readme-02.txt file. 
 
-Here is a magic decoder ring to decipher the performance gobbledygook:
-The text __'10s = 26368.9/s'__ means that in the last 10 seconds, throughput was 26,368.9 requests per second.  That's fast.
+Is performance good or bad?  Here is a magic decoder ring to decipher the performance gobbledygook metrics:
 <pre>
 summary + 263689 in    10s = 26368.9/s Avg:     0 Min:     0 Max:    73 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
 </pre>
+The text 
+```
+__'10s = 26368.9/s'__ 
+```
+...means that in the last 10 seconds, throughput was 26,368.9 requests per second.  That's fast.  Avg/Min/Max are in ms.  
 
 
 Other notes:
 1. Once you start the H2 db with 'db/startDb.sh', just leave it running until the next time you shut down your machine.  This is window 1 in the table above.  If you restart the db, also rerun the 00_warmup for about 3 min.
 2. The startPsWar\*.sh files all listen on the same port.  This will keep you from accidentally starting two war files at the same time.  The war file is started when it displays __"Started PerformanceSandboxApp in 9.013 seconds"__
+3. If there are any errors, there is a setup issue.  Tests should always have this:  Err:     0 (0.00%)
