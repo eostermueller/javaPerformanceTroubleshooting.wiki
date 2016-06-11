@@ -62,7 +62,7 @@ This table details what you need running in each of the 4 prompts:
 Notes about running the tests:
 
 1. Once you start the H2 db with 'db/startDb.sh', just leave it running until the next time you shut down your machine.  This is window 1 in the table above.  If you restart the db, also rerun the 00_warmup for about 3 min.
-2. Start the Spring Boot Jetty server (window 2, above).  'cd' to a numbered folder, say 02, and start the .war file with ./startPsWar-02.sh.  Each sandbox (aka, each numbered folder) has its own start\* script.  It is eacy to forget to restart when switching folders!  Wait for the startup to complete before running the load\* script:
+2. Start the Spring Boot Jetty server (window 2, above).  'cd' to a numbered folder, say 02, and start the .war file with ./startPsWar-02.sh.  Each sandbox (aka, each numbered folder) has its own start\* script.  It is easy to forget to restart when switching folders!  Wait for the startup to complete before running the load\* script:
   <pre><code>
   2016-06-06 02:34:55.128  INFO 97318 --- [           main] c.g.e.perfSandbox.PerformanceSandboxApp  : Started PerformanceSandboxApp in 9.013 seconds (JVM running for 9.576)
   </code></pre>
