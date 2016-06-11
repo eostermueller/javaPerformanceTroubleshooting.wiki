@@ -37,7 +37,9 @@ These Performance examples should run on any platform.  Only MacOS has been test
 3. cd to the db folder and unzip the file.
 4. chmd +x *.sh and start the database:  ./startDb.sh
 5. While still in the 'db' folder, run "./loadDb.sh" to populate the H2 database. This script will take a few minutes to run, depending on your hardware.  
-    > The script loadDb.sh will create 200mb of data in the db/data folder.  To change the location, change the BASE_DIR environment variable to an existing folder where you want the data to be created.
+
+    ```The script loadDb.sh will create 200mb of data in the db/data folder.  To change the location, change the startDb.sh script's BASE_DIR environment variable to an existing folder where you want the data to be created.
+    ```
 6. Warm up the database by running the 00_warmup (see below for details).  Stop the warmup test after about 3 minutes.  Re-run this warmup any time you restart the DB.
 </pre>
 
