@@ -70,7 +70,7 @@ The text
 
 ## Reference
 This reference shows the processes that run in each of the four prompts.
-Again, sandbox 02 is used an an example.
+Again, sandbox 02 is used as an example.
 
 | | script | description | notes | to stop the process |
 |---|---|---|---|---|
