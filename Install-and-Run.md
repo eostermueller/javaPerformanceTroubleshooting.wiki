@@ -22,12 +22,10 @@ These Performance examples should run on any platform.  Only MacOS has been test
   mvn clean package
   </pre>
   ...and be sure to look for the "[INFO] BUILD SUCCESS" message and look for the output war file:
-  <pre><code>
+  <pre>
   warProject/target/perfSandbox.war
-  </code></pre>
+  </pre>
   
-  
-
 ## Step 3: Configure Environment / Install and Load Database.
   <p>
 [Step 3 Screencast](http://g.recordit.co/V7vOn5fR1J.gif "Animated GIF of install" target="_blank")  
@@ -38,7 +36,8 @@ These Performance examples should run on any platform.  Only MacOS has been test
 4. chmd +x *.sh and start the database:  ./startDb.sh
 5. While still in the 'db' folder, run "./loadDb.sh" to populate the H2 database. This script will take a few minutes to run, depending on your hardware.  
 
-    ```The script loadDb.sh will create 200mb of data in the db/data folder.  To change the location, change the startDb.sh script's BASE_DIR environment variable to an existing folder where you want the data to be created.
+    ```
+The script loadDb.sh will create 200mb of data in the db/data folder.  To change the location, change the startDb.sh script's BASE_DIR environment variable to an existing folder where you want the data to be created.
     ```
 6. Warm up the database by running the 00_warmup (see below for details).  Stop the warmup test after about 3 minutes.  Re-run this warmup any time you restart the DB.
 </pre>
