@@ -43,7 +43,7 @@ loadDb.sh will create 200mb of data in the db/data folder.  To change the locati
 </pre>
 
 
-## Step 4: Run the performance tests
+## Step 4: Compare Performance in one Sandbox
 [Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one sandbox test" target="_blank")  
 
 
