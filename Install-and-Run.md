@@ -47,7 +47,7 @@ loadDb.sh will create 200mb of data in the db/data folder.  To change the locati
 [Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one sandbox test" target="_blank")  
 
 
-You will need 3 or 4 command prompts to run each sandbox test.  Optionally,  use [tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux") for mac/linux to create 4 ssh windows in a single osx "Terminal" instance.
+You will need 3 or 4 command prompts to run each sandbox test.  Optionally,  use [tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux") for mac/linux to manage all of these windows.  Tmux is software with incredible magical powers.
 
 This table details what you need running in each of the 3 or 4 terminal/command prompt/console windows:
 
@@ -56,7 +56,7 @@ This table details what you need running in each of the 3 or 4 terminal/command 
 | 1| ./db/startDb.sh | H2 DB | This same process must be started for all sandboxes (00_warmup, 01, 02, etc...) | Use Ctrl+C |
 | 2| 00_warmup/startPsWar-warmup.sh | Spring Boot Jetty Web Server | Startup Script specific to the 00_warmup sandbox | Use Ctrl+C |
 | 3| 00_warmup/load-00-warmup.sh | JMeter load (via cmd line) | Load script specific to the 00_warmup sandbx | Use Ctrl+C |
-| 4| none | none | Used for checking things out, like using JAVA_HoME/bin/jps to confirm which java processes are running ||
+| 4| none | none | Used for checking things out, like using JAVA_HOME/bin/jps to confirm which java processes are running ||
 
 
 Notes about running the tests:
