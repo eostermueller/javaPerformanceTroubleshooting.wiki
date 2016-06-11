@@ -53,9 +53,9 @@ This example shows how to compare the performance of the two tests (a & b) in sa
 
 1. In prompt 1, start the db. 
 2. In prompts 2 & 3, 'cd' to the 02 folder.  
-3. In prompt 2, run startPsWar-02.sh.  Wait till it starts
-4. Run load-02a.sh in prompt 3. Let it run for a minute or so and get a feel for the performance.
-5. In prompt 3, use Ctrl+C to stop applying load, and run the other load script -- load-02b.sh -- and see if it performance better or worse.
+3. In prompt 2, run ./startPsWar-02.sh.  Wait till it starts
+4. Run ./load-02a.sh in prompt 3. Let it run for a minute or so and get a feel for the performance, then use Ctrl+C t stop it.
+5. Run the other load script -- ./load-02b.sh -- and see if it performance better or worse.
 6. Answer the questions in the 02/readme-02.txt file.  There might even be some hints in there.
 
 What do these gobbledygook metrics mean?
