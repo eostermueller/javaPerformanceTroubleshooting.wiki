@@ -1,5 +1,6 @@
 This page shows you how to install and run live demonstrations of Java performance problems.
-Currently the performanceGolf repo has 5 numbered challenges and there is one numbered folder (01,02,05,06,07) for each challenge.  Inside each numbered folder, you compare the performance of two alternative technical approaches to the same SOA/REST-like processing.  For example, for challenge 02, ```02/load-02a.sh``` is the first approach and ```02/load-02b.sh``` is the second approach to compare.
+
+This repo has 5 numbered challenges and there is one numbered folder (01,02,05,06,07) for each challenge.  Inside each numbered folder, you compare the performance of two alternative technical approaches to the same SOA/REST-like processing.  For example, for challenge 02, ```02/load-02a.sh``` is the first approach and ```02/load-02b.sh``` is the second approach to compare.
 
 Each challenge on codegolf.stackexchange.com is for just one numbered folder.
 The readme-0?.txt file in each numbered folder offers some clues.
