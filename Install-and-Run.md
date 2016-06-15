@@ -1,6 +1,8 @@
-This page shows you how to install and run live demonstrations of Java performance problems -- currently there are 5 of them:  01, 02, 05, 06, and 07.
-Each sandbox has two "load\*.sh" files (although 07 has more).  Run the "load\*.sh" scripts one at a time and compare their performance.
-The readme-0?.txt file in each sandbox offers some clues.
+This page shows you how to install and run live demonstrations of Java performance problems.
+Currently the performanceGolf repo has 5 numbered challenges and there is one numbered folder (01,02,05,06,07) for each challenge.  Inside each numbered folder, you compare the performance of two alternative technical approaches to the same SOA/REST-like processing.  For example, for challenge 02, ```02/load-02a.sh``` is the first approach and ```02/load-02b.sh``` is the second approach to compare.
+
+Each challenge on codegolf.stackexchange.com is for just one numbered folder.
+The readme-0?.txt file in each numbered folder offers some clues.
 
 ## Step 0: Supported Platforms
 These Performance examples should run on any platform.  Tested on MacOS and MS-Windows.  Should work on Linux.
@@ -24,7 +26,7 @@ These Performance examples should run on any platform.  Tested on MacOS and MS-W
   </pre>
   ...and be sure to look for the "[INFO] BUILD SUCCESS" message and look for the output war file:
   <pre>
-  $PG_HOME/warProject/target/perfSandbox.war
+  $PG_HOME/warProject/target/performanceGolf.war
   </pre>
   
 ## Step 3: Configure Environment / Install and Load Database.
@@ -44,13 +46,13 @@ loadDb.sh will create 200mb of data in the db/data folder.  To change the locati
 </pre>
 
 
-## Step 4: Compare Performance in one Sandbox
-[Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one sandbox test" target="_blank")  
+## Step 4: Compare Performance of 2 Solutions in Each Numbered Folder
+[Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one test" target="_blank")  
 
 
-You will need 4 command prompts to run each sandbox test (see html table below for quick reference).  For mac/linux, consider using [Tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux"), as shown in the screencast, to manage all those prompts.  For MS-Win, we made sure you can double-click to launch all the batch files.
+You will need 4 command prompts to run each test (see html table below for quick reference).  For mac/linux, consider using [Tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux"), as shown in the screencast, to manage all those prompts.  For MS-Win, we made sure you can double-click to launch all the batch files.
 
-This example shows how to compare the performance of the two tests (a & b) in sandbox 02.
+This example shows how to compare the performance of the two tests (a & b) in numbered folder 02.
 
 1. In prompt 1, start the db....might already be started from above.
 2. In prompts 2 & 3, 'cd' to the 02 folder.  
@@ -71,7 +73,7 @@ The text
 
 ## Reference
 This reference shows the processes that run in each of the four prompts.
-Again, sandbox 02 is used as an example.
+Again, the 02 folder is used as an example.
 
 | | script | description | notes | to stop the process |
 |---|---|---|---|---|
