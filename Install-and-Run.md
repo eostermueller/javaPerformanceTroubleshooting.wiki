@@ -3,7 +3,7 @@ Each sandbox has two "load\*.sh" files (although 07 has more).  Run the "load\*.
 The readme-0?.txt file in each sandbox offers some clues.
 
 ## Step 0: Supported Platforms
-These Performance examples should run on any platform.  Only MacOS has been tested at this time.  MS-Windows script support coming soon.
+These Performance examples should run on any platform.  Tested on MacOS and MS-Windows.  Should work on Linux.
 
 ## Step 1: Install Prerequisites
 1. Install JDK 1.8 or greater.
@@ -48,7 +48,7 @@ loadDb.sh will create 200mb of data in the db/data folder.  To change the locati
 [Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one sandbox test" target="_blank")  
 
 
-You will need 4 command prompts to run each sandbox test.  The 'Reference' table below details each one.  [Tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux") for mac/linux is software with incredible magical powers.  Consider using it to manage all of these prompts.
+You will need 4 command prompts to run each sandbox test.  The 'Reference' table below details each one.  For mac/linux, consider using [Tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux"), as shown in the screencast, to manage all those prompts.  For MS-Win, we made sure you can double-click to launch all the batch files.
 
 This example shows how to compare the performance of the two tests (a & b) in sandbox 02.
 
