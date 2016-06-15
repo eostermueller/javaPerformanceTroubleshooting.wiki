@@ -48,7 +48,7 @@ loadDb.sh will create 200mb of data in the db/data folder.  To change the locati
 [Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one sandbox test" target="_blank")  
 
 
-You will need 4 command prompts to run each sandbox test.  The 'Reference' table below details each one.  For mac/linux, consider using [Tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux"), as shown in the screencast, to manage all those prompts.  For MS-Win, we made sure you can double-click to launch all the batch files.
+You will need 4 command prompts to run each sandbox test (see html table below for quick reference).  For mac/linux, consider using [Tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux"), as shown in the screencast, to manage all those prompts.  For MS-Win, we made sure you can double-click to launch all the batch files.
 
 This example shows how to compare the performance of the two tests (a & b) in sandbox 02.
 
