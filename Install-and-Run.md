@@ -15,7 +15,7 @@ These Performance examples should run on any platform.  Tested on MacOS and MS-W
 
 ## Step 2: Install and Build War File
   <p>
-[Step 2 Screencast](http://g.recordit.co/yb8Otyglc2.gif "Animated GIF of install" target="_blank")  
+[Step 2 Screencast](http://g.recordit.co/yb8Otyglc2.gif "Animated GIF of install" target="_blank")  (the perfSandbox name in the screencast is out of date).
 
 1. Clone the repo from github.com:  https://github.com/eostermueller/performanceGolf (or download and unzip).
 2. PG_HOME.  The folder with README.md will be referred to as PG_HOME.  The bin, warProject and db folders are siblings f README.md.
@@ -32,7 +32,7 @@ These Performance examples should run on any platform.  Tested on MacOS and MS-W
   
 ## Step 3: Configure Environment / Install and Load Database.
   <p>
-[Step 3 Screencast](http://g.recordit.co/V7vOn5fR1J.gif "Animated GIF of install" target="_blank")  
+[Step 3 Screencast](http://g.recordit.co/V7vOn5fR1J.gif "Animated GIF of install" target="_blank")  (the perfSandbox name in the screencast is out of date).
 
 1. Edit the "$PG_HOME/bin/setenv.sh" and add JMETER_HOME and JAVA_HOME locations.
 2. Download the latest H2 .zip file (http://www.h2database.com/h2-2016-05-26.zip) to the $PG_HOME/db folder. 
@@ -48,7 +48,7 @@ loadDb.sh will create 200mb of data in the db/data folder.  To change the locati
 
 
 ## Step 4: Compare Performance of 2 Solutions in Each Numbered Folder
-[Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one test" target="_blank")  
+[Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one test" target="_blank")  (the perfSandbox name in the screencast is out of date).
 
 
 You will need 4 command prompts to run each test (see html table below for quick reference).  For mac/linux, consider using [Tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux"), as shown in the screencast, to manage all those prompts.  For MS-Win, we made sure you can double-click to launch all the batch files.
