@@ -2,9 +2,9 @@
 |---|---|
 | HTTPS load is applied on this TCP port | 8675 |
 | performanceGolf.war connects over HTTP to backend system that listens on this TCP port  | 8676 |
-| <h2database.com> TCP Server | tcp://localhost:9092 (only local connections) |
-| <h2database.com> PGServer| pg://localhost:5435 (only local connections) |
-| <h2database.com> Web/Console Server| http://localhost:8082 (only local connections) |
+| [h2](h2database.com) TCP Server | tcp://localhost:9092 (only local connections) |
+| [h2](h2database.com) PGServer| pg://localhost:5435 (only local connections) |
+| [h2](h2database.com) Web/Console Server| http://localhost:8082 (only local connections) |
 
 
 
