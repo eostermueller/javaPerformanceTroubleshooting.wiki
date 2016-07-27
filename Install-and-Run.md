@@ -18,7 +18,7 @@ These Performance examples should run on any platform.  Tested on MacOS and MS-W
 [Step 2 Screencast](http://g.recordit.co/yb8Otyglc2.gif "Animated GIF of install" target="_blank")  (the perfSandbox name in the screencast is out of date).
 
 1. Clone the repo from github.com:  https://github.com/eostermueller/performanceGolf (or download and unzip).
-2. PG_HOME.  The folder with README.md will be referred to as PG_HOME.  The bin, warProject and db folders are siblings f README.md.
+2. PG_HOME.  The folder with README.md will be referred to as PG_HOME.  The bin, warProject and db folders are siblings of README.md.
 3. Build the war file
 
   <pre>
@@ -35,10 +35,10 @@ These Performance examples should run on any platform.  Tested on MacOS and MS-W
 [Step 3 Screencast](http://g.recordit.co/V7vOn5fR1J.gif "Animated GIF of install" target="_blank")  (the perfSandbox name in the screencast is out of date).
 
 1. Edit the "$PG_HOME/bin/setenv.sh" and add JMETER_HOME and JAVA_HOME locations.
-2. Download the latest H2 .zip file (http://www.h2database.com/h2-2016-05-26.zip) to the $PG_HOME/db folder. 
-3. cd to the db folder and unzip the file.
-4. chmod +x *.sh and start the database:  ./startDb.sh
-5. While still in the 'db' folder, run "./loadDb.sh" to populate the H2 database. This script will take a few minutes to run, depending on your hardware.  
+2. cd to $PG_HOME/db folder.
+3. chmod +x *.sh and start the database:  ./startDb.sh
+4. Open a new prompt window and cd to the same folder ($PG_HOME/db).
+5. run "./loadDb.sh" to populate the H2 database. This script will take a few minutes to run, depending on your hardware.  
 
     <code>
 loadDb.sh will create 200mb of data in the db/data folder.  To change the location, change BASE_DIR in  startDb.sh and restart the db and rerun loadDb.sh.
