@@ -2,7 +2,7 @@ You will need these port numbers to help with your performance troubleshooting:
 
 | Description | Value | 
 |---|---|
-| HTTPS load is applied on this TCP port | 8675 |
+| Using JMeter, HTTPS load is applied on this TCP port | 8675 |
 | performanceGolf.war connects over HTTP to backend system that listens on this TCP port  | 8676 |
 | [h2](http://h2database.com) TCP Server | tcp://localhost:9092 (only local connections) |
 | [h2](http://h2database.com) PGServer| pg://localhost:5435 (only local connections) |
