@@ -11,7 +11,7 @@ These Performance examples should run on any platform.  Tested on MacOS and MS-W
 ## Step 1: Install Prerequisites
 1. Install JDK 1.8 or greater.
 2. Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH.
-3. JMeter, 2.13 or greater (http://jmeter.apache.org)
+3. Internet connection for jar dependencies.
 
 ## Step 2: Install and Build War File
   <p>
