@@ -49,11 +49,19 @@ But each test has its own war file launch and load generation launch, which you 
 
 ## Step 3: Start the database.
 
-Make sure the PG_HoME/db/startDb.sh script is running.
+If PG_HOME/db/startDb.sh is not already started, then run it.
+The window will block with this message:
+
+    TCP server running at tcp://192.168.1.66:9092 (only local connections)
+    Web Console server running at http://192.168.1.66:8082 (only local connections)
 
 ## Step 4: Start the war file and load script.
 
-1) Start the 04a war file like this:  ./startWar.sh 04a
+1) Start the 04a war file like this:  'cd' to the PG_HOME folder and run this:  ./startWar.sh 04a
+    The war file is started when you see a message like this:
+
+    Started PerformanceSandboxApp in 10.87 seconds (JVM running for 11.566)
+
 
 2) Apply load like this:  ./load.sh 04.jmx
 
