@@ -9,45 +9,23 @@ The readme-0?.txt file in each numbered folder offers some clues.
 These Performance examples should run on any platform.  Tested on MacOS and MS-Windows.  Should work on Linux.
 
 ## Step 1: Install Prerequisites
-1. Install JDK 1.8 or greater.
+1. Install JDK 1.8 or greater. Make sure JAVA_HOME/bin is in the PATH.
 2. Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH.
 3. Internet connection for jar dependencies.
 
 ## Step 2: Install and Build War File
-  <p>
-[Step 2 Screencast](http://g.recordit.co/yb8Otyglc2.gif "Animated GIF of install" target="_blank")  (the perfSandbox name in the screencast is out of date).
 
 1. Clone the repo from github.com:  https://github.com/eostermueller/performanceGolf (or download and unzip).
-2. PG_HOME.  The folder with README.md will be referred to as PG_HOME.  The bin, warProject and db folders are siblings of README.md.
-3. Build the war file
+2. The folder with README.md will be referred to as PG_HOME.  
+3. Open a prompt/terminal and 'cd' to the PG_HOME folder.
+4. Run the init script to create the war file and the database.  
+- - -
+**INFO: This will take 5-10 minutes to populate the 1gb db.**
+- - -
+    **WINDOWS:** cd to the PG_HOME folder and run init.cmd
+    **Bash**: cd the the PG_HOME folder.  chmod +x init.sh and run ./init.sh
 
-  <pre>
-  cd $PG_HOME/warProject
-  mvn clean package
-  </pre>
-  ...and be sure to look for the "[INFO] BUILD SUCCESS" message and look for the output war file:
-  <pre>
-  $PG_HOME/warProject/target/performanceGolf.war
-  </pre>
-  
-## Step 3: Configure Environment / Install and Load Database.
-  <p>
-[Step 3 Screencast](http://g.recordit.co/V7vOn5fR1J.gif "Animated GIF of install" target="_blank")  (the perfSandbox name in the screencast is out of date).
-
-1. Edit the "$PG_HOME/bin/setenv.sh" and add JMETER_HOME and JAVA_HOME locations.
-2. cd to $PG_HOME/db folder.
-3. chmod +x *.sh and start the database:  ./startDb.sh
-4. Open a new prompt window and cd to the same folder ($PG_HOME/db).
-5. run "./loadDb.sh" to populate the H2 database. This script will take a few minutes to run, depending on your hardware.  
-
-    <code>
-loadDb.sh will create 200mb of data in the db/data folder.  To change the location, change BASE_DIR in  startDb.sh and restart the db and rerun loadDb.sh.
-    </code>
-6. Warm up the database by running the 00_warmup (see below for details).  Stop the warmup test after about 3 minutes.  Re-run this warmup any time you restart the DB.
-</pre>
-
-
-## Step 4: Compare Performance of 2 Solutions in Each Numbered Folder
+## Step 3: Compare Performance of 2 Solutions in Each Numbered Folder
 [Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one test" target="_blank")  (the perfSandbox name in the screencast is out of date).
 
 
