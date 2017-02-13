@@ -1,25 +1,10 @@
 This page shows you how to install and run live demonstrations of Java performance problems.
 You must run a one-time init.sh script to build the war file and create the database.  This script takes about 5-10 minutes to run.
 
-There are 13 different performance examples, each has two tests -- an 'a' test and a 'b' test, and one test will perform better than the other.  It is your job to figure out why!
+There are 13 different performance examples, each has two tests -- an 'a' test and a 'b' test, and one test will perform better than the other.  Run each test, one at a time.  Decide which test is slower, looking at the load gen metrics, and hook up your choice of monitoring tools to find out what's slowing down the slower test.
 
-Once you launch the db with the "db/startDb.sh" script, you can keep it running for all examples/tests.
-But each test has its own war file launch and load generation launch.
-For example, compare the 'a' and 'b' tests on example 4, you would do this:
-
-1) Make sure the startDb.sh is already running
-2) Start the 04a war file like this:  ./startWar.sh 04a
-3) Apply load like this:  ./load.sh 04.jmx
-
-Let the load test run for a few minutes then use "Ctrl+C" to stop both the load.sh and the startWar.sh script.  Take note of the throughput in the test and stop the load and startWar scripts.  Then repeat the above process, but use '04b' and '04b.jmx' for the load.sh and startWar script parameters.  
-
-Now, compare the throughput of the two tests.  Which test has higher throughput?
-Use monitoring tools of your choice to determine why one test has less throughput than the other.
-
-
-
-
-
+# Init
+Instructions for the one-time build of the war file and creation and population of the db with a few million rows.
 
 ## Step 0: Supported Platforms
 These Performance examples should run on any platform.  Tested on MacOS and MS-Windows.  Should work on Linux.
@@ -40,3 +25,25 @@ These Performance examples should run on any platform.  Tested on MacOS and MS-W
 - - -
     **WINDOWS:** cd to the PG_HOME folder and run init.cmd
     **Bash**: cd the the PG_HOME folder.  chmod +x init.sh and run ./init.sh
+
+# Run/Compare Individual Tests
+
+Once you launch the db, you can keep it running for all examples/tests.
+But each test has its own war file launch and load generation launch, which you should start and stop before and after each test. 
+
+## Step 3: Start the database.
+
+Make sure the PG_HoME/db/startDb.sh script is running.
+
+## Step 4: Start the war file and load script.
+
+1) Start the 04a war file like this:  ./startWar.sh 04a
+
+2) Apply load like this:  ./load.sh 04.jmx
+
+Let the load test run for a few minutes then use "Ctrl+C" to stop both the load.sh and the startWar.sh script.  Take note of the throughput in the test and stop the load and startWar scripts.  Then repeat the above process, but use '04b' and '04b.jmx' for the load.sh and startWar script parameters.  
+
+Now, compare the throughput of the two tests.  Which test has higher throughput?
+Use monitoring tools of your choice to determine why one test has less throughput than the other.
+
+
