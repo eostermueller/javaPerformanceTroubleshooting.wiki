@@ -1,17 +1,33 @@
 This page shows you how to install and run live demonstrations of Java performance problems.
+You must run a one-time init.sh script to build the war file and create the database.  This script takes about 5-10 minutes to run.
 
-This repo has 5 numbered challenges and there is one numbered folder (01,02,05,06,07) for each challenge.  Inside each numbered folder, you compare the performance of two alternative technical approaches to the same SOA/REST-like processing.  For example, for challenge 02, ```02/load-02a.sh``` is the first approach and ```02/load-02b.sh``` is the second approach to compare.
+There are 13 different performance examples, each has two tests -- an 'a' test and a 'b' test, and one test will perform better than the other.  It is your job to figure out why!
 
-Each challenge on codegolf.stackexchange.com is for just one numbered folder.
-The readme-0?.txt file in each numbered folder offers some clues.
+Once you launch the db with the "db/startDb.sh" script, you can keep it running for all examples/tests.
+But each test has its own war file launch and load generation launch.
+For example, compare the 'a' and 'b' tests on example 4, you would do this:
+
+1) Make sure the startDb.sh is already running
+2) Start the 04a war file like this:  ./startWar.sh 04a
+3) Apply load like this:  ./load.sh 04.jmx
+
+Let the load test run for a few minutes then use "Ctrl+C" to stop both the load.sh and the startWar.sh script.  Take note of the throughput in the test and stop the load and startWar scripts.  Then repeat the above process, but use '04b' and '04b.jmx' for the load.sh and startWar script parameters.  
+
+Now, compare the throughput of the two tests.  Which test has higher throughput?
+Use monitoring tools of your choice to determine why one test has less throughput than the other.
+
+
+
+
+
 
 ## Step 0: Supported Platforms
 These Performance examples should run on any platform.  Tested on MacOS and MS-Windows.  Should work on Linux.
 
 ## Step 1: Install Prerequisites
 1. Install JDK 1.8 or greater. Make sure JAVA_HOME/bin is in the PATH.
-2. Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH.
-3. Internet connection for jar dependencies.
+2. Install Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH.
+3. You will need an internet connection to download dependencies.
 
 ## Step 2: Install and Build War File
 
@@ -24,48 +40,3 @@ These Performance examples should run on any platform.  Tested on MacOS and MS-W
 - - -
     **WINDOWS:** cd to the PG_HOME folder and run init.cmd
     **Bash**: cd the the PG_HOME folder.  chmod +x init.sh and run ./init.sh
-
-## Step 3: Compare Performance of 2 Solutions in Each Numbered Folder
-[Step 4 Screencast](http://g.recordit.co/GWDvnNfw3A.gif "Animated GIF to run one test" target="_blank")  (the perfSandbox name in the screencast is out of date).
-
-
-You will need 4 command prompts to run each test (see html table below for quick reference).  For mac/linux, consider using [Tmux](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/ "a tmux blog post with install instructions for mac/linux"), as shown in the screencast, to manage all those prompts.  For MS-Win, we made sure you can double-click to launch all the batch files.
-
-This example shows how to compare the performance of the two tests (a & b) in numbered folder 02.
-
-1. In prompt 1, start the db....might already be started from above.
-2. In prompts 2 & 3, 'cd' to the 02 folder.  
-3. In prompt 2, run ./startPsWar-02.sh.  Wait till it starts
-4. Run ./load-02a.sh in prompt 3. Let it run for a minute or so and get a feel for the performance, then use Ctrl+C to stop it.
-5. Run the other load script -- ./load-02b.sh -- and see if it performance better or worse.
-6. Answer the questions in the 02/readme-02.txt file.  There might even be some hints in there.
-
-What do these gobbledygook metrics mean?
-<pre>
-summary + 263689 in    10s = 26368.9/s Avg:     0 Min:     0 Max:    73 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
-</pre>
-The text 
-```
-10s = 26368.9/s
-```
-...means that in the last 10 seconds, throughput was 26,368.9 requests per second.  That's fast.  Avg/Min/Max are in ms.  
-
-## Reference
-This reference shows the processes that run in each of the four prompts.
-Again, the 02 folder is used as an example.
-
-| | script | description | notes | to stop the process |
-|---|---|---|---|---|
-| 1| ./db/startDb.sh | H2 DB | This same process must be started for all sandboxes (00_warmup, 01, 02, etc...) | Use Ctrl+C |
-| 2| 02/startPsWar-02.sh | Spring Boot Jetty Web Server | Startup Script specific to the 02 sandbox | Use Ctrl+C |
-| 3| 02/load-02a.sh | JMeter load (via cmd line) | One of two load scripts specific to the 02 sandbox | Use Ctrl+C |
-| 4| none | none | Used for checking things out, like using JAVA_HOME/bin/jps to confirm which java processes are running ||
-
-
-
-
-Other notes:
-
-1. Once you start the H2 db with 'db/startDb.sh', just leave it running until the next time you shut down your machine.  This is window 1 in the table above.  If you restart the db, also rerun the 00_warmup for about 3 min.
-2. The startPsWar\*.sh files all listen on the same port.  This will keep you from accidentally starting two war files at the same time.  The war file is started when it displays __"Started PerformanceSandboxApp in 9.013 seconds"__
-3. If there are any errors, there is a setup issue.  The output of the "./load\*.sh" scripts must always have this:  __Err:     0 (0.00%)__
