@@ -19,14 +19,13 @@ Instructions for the one-time compile/build of the war file and creation/populat
 4. Run the init script to create the war file and the database. 
 
 ***
-
 This will take 5-10 minutes to populate the 1gb db.
-
 ***
 
-    **WINDOWS:** cd to the PG_HOME folder and run init.cmd
+    For MS-Windows: cd to the PG_HOME folder and run init.cmd
+    For Bash: cd the the PG_HOME folder.  chmod +x init.sh and run ./init.sh
 
-    **Bash**: cd the the PG_HOME folder.  chmod +x init.sh and run ./init.sh
+When the script is finished, you will see this:
 
 
 # Run/Compare Individual Tests
