@@ -64,7 +64,7 @@ The window will block with this message:
     Started PerformanceSandboxApp in 10.87 seconds (JVM running for 11.566)
 
 
-2) Apply load like this:  ./load.sh 04.jmx
+2) Apply load like this:  ./load.sh 04a.jmx
 
 Let the load test run for a few minutes then use "Ctrl+C" to stop both the load.sh and the startWar.sh script.  Take note of the throughput in the test and stop the load and startWar scripts.  Then repeat the above process, but use '04b' and '04b.jmx' for the load.sh and startWar script parameters.  
 
