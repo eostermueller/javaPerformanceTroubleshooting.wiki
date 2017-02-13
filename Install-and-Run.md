@@ -3,8 +3,10 @@ You must run a one-time init.sh script to build the war file and create the data
 
 There are 13 different performance examples, each has two tests -- an 'a' test and a 'b' test, and one test will perform better than the other.  Run each test, one at a time.  Decide which test is slower, looking at the load gen metrics, and hook up your choice of monitoring tools to find out what's slowing down the slower test.
 
+These tests run on any platform with Java.  Tested on MacOS and MS-Windows.  Should work on Linux.
+
 # One Time Initialization
-Before running a test, you will need to install a few dependencies and run a single script -- init.sh.  This one-time script compiles/builds the war file and create/populates the db with a few million rows.  These tests run on any platform with Java.  Tested on MacOS and MS-Windows.  Should work on Linux.
+Before running a test, you will need to install a few dependencies and run a single script -- init.sh.  This one-time script compiles/builds the war file and create/populates the db with a few million rows.
 
 ## Step 1: Install Prerequisites
 1. Install JDK 1.8 or greater. Make sure JAVA_HOME/bin is in the PATH.
@@ -27,6 +29,18 @@ This will take 5-10 minutes to populate the 1gb db.
 
 When the script is finished, you will see this:
 
+    @@ Here are row counts of tables:
+    @@
+    [INFO] S01.BRANCHES=100
+    [INFO] S01.ACCOUNTS=125000
+    [INFO] S01.HISTORY=1250000
+    [INFO] S02.BRANCHES=100
+    [INFO] S02.ACCOUNTS=250000
+    [INFO] S02.HISTORY=2500000
+    Shutting down TCP Server at tcp://localhost:9092
+    @@
+    @@ init.sh is finished.
+    @@ The db has been stopped.
 
 # Run/Compare Individual Tests
 
