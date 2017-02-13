@@ -24,8 +24,9 @@ Before running a test, you will need to install a few dependencies and run a sin
 This will take 5-10 minutes to populate the 1gb db.
 ***
 
-    For MS-Windows: cd to the PG_HOME folder and run init.cmd
-    For Bash: cd the the PG_HOME folder.  chmod +x init.sh and run ./init.sh
+    'cd' to the PG_HOME folder.
+    For MS-Windows: run init.cmd
+    For Bash: chmod +x init.sh and run ./init.sh
 
 When the script is finished, you will see this:
 
