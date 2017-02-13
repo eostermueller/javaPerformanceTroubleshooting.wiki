@@ -11,7 +11,7 @@ Before running a test, you will need to install a few dependencies and run a sin
 ## Step 1: Install Prerequisites
 1. Install JDK 1.8 or greater. Make sure JAVA_HOME/bin is in the PATH.
 2. Install Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH.
-3. You will need an internet connection to download dependencies.
+3. This script needs an internet connection to download dependencies.
 
 ## Step 2: Run the One-time Init Script
 
