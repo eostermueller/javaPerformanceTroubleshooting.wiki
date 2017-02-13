@@ -3,8 +3,8 @@ You must run a one-time init.sh script to build the war file and create the data
 
 There are 13 different performance examples, each has two tests -- an 'a' test and a 'b' test, and one test will perform better than the other.  Run each test, one at a time.  Decide which test is slower, looking at the load gen metrics, and hook up your choice of monitoring tools to find out what's slowing down the slower test.
 
-# Init
-Instructions for the one-time build of the war file and creation and population of the db with a few million rows.
+# One Time Initialization
+Instructions for the one-time compile/build of the war file and creation/population of the db with a few million rows.
 
 ## Step 0: Supported Platforms
 These Performance examples should run on any platform.  Tested on MacOS and MS-Windows.  Should work on Linux.
