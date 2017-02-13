@@ -4,14 +4,14 @@ You must run a one-time init.sh script to build the war file and create the data
 There are 13 different performance examples, each has two tests -- an 'a' test and a 'b' test, and one test will perform better than the other.  Run each test, one at a time.  Decide which test is slower, looking at the load gen metrics, and hook up your choice of monitoring tools to find out what's slowing down the slower test.
 
 # One Time Initialization
-Instructions for the one-time compile/build of the war file and creation/population of the db with a few million rows.  These Performance examples should run on any platform.  Tested on MacOS and MS-Windows.  Should work on Linux.
+Before running a test, you will need to install a few dependencies and run a single script -- init.sh.  This one-time script compiles/builds the war file and create/populates the db with a few million rows.  These tests run on any platform with Java.  Tested on MacOS and MS-Windows.  Should work on Linux.
 
 ## Step 1: Install Prerequisites
 1. Install JDK 1.8 or greater. Make sure JAVA_HOME/bin is in the PATH.
 2. Install Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH.
 3. You will need an internet connection to download dependencies.
 
-## Step 2: Install and Build War File
+## Step 2: Run the One-time Init Script
 
 1. Clone the repo from github.com:  https://github.com/eostermueller/performanceGolf (or download and unzip).
 2. The folder with README.md will be referred to as PG_HOME.  
