@@ -1,5 +1,5 @@
 This page shows you how to install and run live demonstrations of Java performance problems.
-You must run a one-time init.sh script to build the war file and create the database.  This script takes about 5-10 minutes to run.
+You must run a one-time init.sh/init.cmd script to build the war file and create the database.  This script takes about 5-10 minutes to run.
 
 There are 13 different performance examples, each has two tests -- an 'a' test and a 'b' test, and one test will perform better than the other.  Run each test, one at a time.  Decide which test is slower, looking at the load gen metrics, and hook up your choice of monitoring tools to find out what's slowing down the slower test.
 
