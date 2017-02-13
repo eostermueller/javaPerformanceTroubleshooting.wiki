@@ -48,6 +48,12 @@ When the script is finished, you will see this:
 Once you launch the db, you can keep it running for all examples/tests.
 But each test has its own war file launch and load generation launch, which you should start and stop before and after each test. 
 
+Three windows are required for each test -- one for the db, war, and load generation.  Additional windows are sometimes required for troubleshooting.
+
+The program [tmux](https://tmux.github.io/) is real helpful for working with multiple windows.
+Here is a screencast using 3 tmux windows to launch test 01a:
+![](http://recordit.co/iEMpbBUfQ0)
+
 ## Step 3: Start the database.
 
 If PG_HOME/db/startDb.sh is not already started, then run it.
