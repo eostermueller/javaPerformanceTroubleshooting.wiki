@@ -16,12 +16,18 @@ Instructions for the one-time compile/build of the war file and creation/populat
 1. Clone the repo from github.com:  https://github.com/eostermueller/performanceGolf (or download and unzip).
 2. The folder with README.md will be referred to as PG_HOME.  
 3. Open a prompt/terminal and 'cd' to the PG_HOME folder.
-4. Run the init script to create the war file and the database.  
-- - -
-**INFO: This will take 5-10 minutes to populate the 1gb db.**
-- - -
+4. Run the init script to create the war file and the database. 
+
+***
+
+This will take 5-10 minutes to populate the 1gb db.
+
+***
+
     **WINDOWS:** cd to the PG_HOME folder and run init.cmd
+
     **Bash**: cd the the PG_HOME folder.  chmod +x init.sh and run ./init.sh
+
 
 # Run/Compare Individual Tests
 
