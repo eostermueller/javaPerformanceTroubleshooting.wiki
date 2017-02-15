@@ -52,7 +52,7 @@ Three windows are required for each test -- one for the db, war, and load genera
 
 The program [tmux](https://tmux.github.io/) is real helpful for working with multiple windows.
 Here is a screencast using 3 tmux windows to launch test 01a:
-![](http://recordit.co/iEMpbBUfQ0)
+![testing](http://recordit.co/iEMpbBUfQ0)
 
 ## Step 3: Start the database.
 
