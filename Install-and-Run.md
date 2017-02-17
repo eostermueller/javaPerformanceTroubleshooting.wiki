@@ -4,7 +4,7 @@ To build the war file and create the database, you must run a one-time init.sh/i
 There are 13 different performance examples, each has two tests -- an 'a' test and a 'b' test, and one test will perform better than the other.  Run each test one at a time, for about 3-5 minutes each.  Decide which test is slower by looking at the load gen metrics.  Hook up your choice of monitoring tools to find out what's slowing down the slower test.
 
 These tests run on any platform with Java.  Tested on MacOS and MS-Windows.  Should work on Linux.
-Here is an [overview of the processing environment](Environment).
+Here is a quick overview of the [processes running in the test.](Environment).
 
 # One Time Initialization
 Before running a test, you will need to install a few dependencies and run a single script -- init.sh.  This one-time script compiles/builds the war file and create/populates the db with a few million rows.
