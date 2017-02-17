@@ -4,6 +4,7 @@ You must run a one-time init.sh/init.cmd script to build the war file and create
 There are 13 different performance examples, each has two tests -- an 'a' test and a 'b' test, and one test will perform better than the other.  Run each test one at a time, for about 3-5 minutes each.  Decide which test is slower by looking at the load gen metrics.  Hook up your choice of monitoring tools to find out what's slowing down the slower test.
 
 These tests run on any platform with Java.  Tested on MacOS and MS-Windows.  Should work on Linux.
+Here is an [overview of the processing environment](Environment).
 
 # One Time Initialization
 Before running a test, you will need to install a few dependencies and run a single script -- init.sh.  This one-time script compiles/builds the war file and create/populates the db with a few million rows.
@@ -11,7 +12,8 @@ Before running a test, you will need to install a few dependencies and run a sin
 ## Step 1: Install Prerequisites
 1. Install JDK 1.8 or greater. Make sure JAVA_HOME/bin is in the PATH.
 2. Install Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH.
-3. This script needs an internet connection to download dependencies.
+3. An internet connection is required while the scripts are running to download dependencies.
+4. Hardware recommendations:  1 machine with 2 cores, at least 4gb of RAM.
 
 ## Step 2: Run the One-time Init Script
 
