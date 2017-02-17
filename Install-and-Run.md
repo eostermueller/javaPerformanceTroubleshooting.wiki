@@ -13,7 +13,7 @@ Before running a test, you will need to install a few dependencies and run a sin
 1. Install JDK 1.8 or greater. Make sure JAVA_HOME/bin is in the PATH.
 2. Install Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH.
 3. An internet connection is required while the scripts are running to download dependencies.
-4. Hardware recommendations:  1 machine with 2 cores, at least 4gb of RAM.
+4. Hardware recommendations:  1 machine with 2 cores, at least 4gb of RAM. 1gb disk space is required for the db.
 
 ## Step 2: Run the One-time Init Script
 
