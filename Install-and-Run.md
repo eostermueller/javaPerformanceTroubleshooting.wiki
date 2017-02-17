@@ -72,7 +72,7 @@ The window will block with this message:
 
 2) Apply load like this:  ./load.sh 04a.jmx
 
-Let the load test run for a few minutes then use "Ctrl+C" to stop both the load.sh and the startWar.sh script. 
+Let the load test run for a few minutes then use "Ctrl+C" to stop both the load.sh and the startWar.sh script.   Also make sure there are no errors (`Err: 0 (0.00%)`, might have to scroll to the right below to see it).
 
 
         [INFO] Waiting for possible Shutdown/StopTestNow/Heapdump message on port 4445
