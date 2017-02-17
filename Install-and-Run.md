@@ -72,7 +72,17 @@ The window will block with this message:
 
 2) Apply load like this:  ./load.sh 04a.jmx
 
-Let the load test run for a few minutes then use "Ctrl+C" to stop both the load.sh and the startWar.sh script.  Take note of the throughput in the test and stop the load and startWar scripts.  Then repeat the above process, but use '04b' and '04b.jmx' for the load.sh and startWar script parameters.  
+Let the load test run for a few minutes then use "Ctrl+C" to stop both the load.sh and the startWar.sh script. 
+
+
+        [INFO] Waiting for possible Shutdown/StopTestNow/Heapdump message on port 4445
+        [INFO] summary +      1 in 00:00:01 =    1.0/s Avg:   859 Min:   859 Max:   859 Err:     0 (0.00%) Active: 1 Started: 1 Finished: 0
+        [INFO] summary +      5 in 00:00:09 =    0.6/s Avg:  4192 Min:  2958 Max:  5234 Err:     0 (0.00%) Active: 3 Started: 3 Finished: 0
+        [INFO] summary =      6 in 00:00:10 =    0.6/s Avg:  3637 Min:   859 Max:  5234 Err:     0 (0.00%)
+        [INFO] summary +      7 in 00:00:10 =    0.7/s Avg:  4279 Min:  2879 Max:  5671 Err:     0 (0.00%) Active: 3 Started: 3 Finished: 0
+        [INFO] summary =     13 in 00:00:20 =    0.7/s Avg:  3982 Min:   859 Max:  5671 Err:     0 (0.00%)
+
+Take note of the throughput in the test and stop the load and startWar scripts.  Then repeat the above process, but use '04b' and '04b.jmx' for the load.sh and startWar script parameters.  
 
 Now, compare the throughput of the two tests.  Which test has higher throughput?
 Use monitoring tools of your choice to determine why one test has less throughput than the other.
