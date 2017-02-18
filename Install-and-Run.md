@@ -84,7 +84,7 @@ Let the load test run for a few minutes then use "Ctrl+C" to stop both the load.
         [INFO] summary +      7 in 00:00:10 =    0.7/s Avg:  4279 Min:  2879 Max:  5671 Err:     0 (0.00%) Active: 3 Started: 3 Finished: 0
         [INFO] summary =     13 in 00:00:20 =    0.7/s Avg:  3982 Min:   859 Max:  5671 Err:     0 (0.00%)
 
-The lines with '+' are from the last 10 seconds.  The lines with '=' are from the very start f the test. This [JMeter doc](http://jmeter.apache.org/usermanual/component_reference.html#Generate_Summary_Results) has more details.
+The lines with '+' are from the most recent 10 seconds.  The lines with '=' are from the very start f the test. This [JMeter doc](http://jmeter.apache.org/usermanual/component_reference.html#Generate_Summary_Results) has more details.
 
 Take note of the throughput in the test and stop the load and startWar scripts.  Then repeat the above process, but use '04b' and '04b.jmx' for the load.sh and startWar script parameters.  
 
