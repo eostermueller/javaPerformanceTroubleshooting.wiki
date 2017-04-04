@@ -1,1 +1,1 @@
-Welcome to the perfSandbox wiki!
+Welcome to the javaPerformanceTroubleshooting wiki!
