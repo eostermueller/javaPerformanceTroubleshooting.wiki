@@ -65,6 +65,7 @@ The window will block with this message:
     Web Console server running at http://192.168.1.66:8082 (only local connections)
 
 ## Step 4: Start the war file and load script.
+There are 12 pairs of tests:  01a and 01b, 02a and 02b, 03a and 03b....etc, up to 12a and 12b.
 
 1) Start the 04a war file like this:  'cd' to the PG_HOME folder and run this:  ./startWar.sh 04a
     The war file is started when you see a message like this:
