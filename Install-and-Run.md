@@ -12,7 +12,7 @@ Before running a test, you will need to install a few dependencies and run a sin
 ## Step 1: Install Prerequisites
 1. Install JDK 1.8 or greater. Make sure JAVA_HOME is points to the folder of your Java 1.8 installation.
 2. Make sure JAVA_HOME/bin is in the PATH.
-3. Install Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH.
+3. Install Maven (http://maven.apache.org).  Make sure 'mvn' is in the PATH. It is a bit long, but here is a [nice maven introduction and install video](http://www.java-success.com/03-%E2%8F%AF-setting-maven-step-step-video-tutorial/).
 4. An internet connection is required while the scripts are running to download dependencies.
 5. Hardware recommendations:  1 machine with 2 cores, at least 4gb of RAM. 1gb disk space is required for the db.
 
