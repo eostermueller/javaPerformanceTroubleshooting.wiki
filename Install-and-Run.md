@@ -93,17 +93,3 @@ Take note of the throughput in the test and stop the load and startWar scripts. 
 Now, compare the throughput of the two tests.  Which test has higher throughput?
 Use monitoring tools of your choice to determine why one test has less throughput than the other.
 
-
-# Troubleshooting
-
-###  Issue 1
-If you run into any issues with the install, I suggest you use these instructions to clear out your local maven repository.  As a caution, this will force maven to re-download a great number of files
-
-`mvn -f pom-startWar.xml dependency:purge-local-repository`
-
-The above Maven command [is documented here](mvn -f pom-startWar.xml dependency:purge-local-repository)
-
-
-
-
-
