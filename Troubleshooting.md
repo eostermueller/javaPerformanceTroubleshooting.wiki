@@ -10,7 +10,7 @@ startWar.sh produces this error message at startup:
 **SOLUTION:** 'cd' to the PG_HOME/db folder first before executing startDb.sh.
 
 
-#  Issue 2
+#  Issue #2
 If you run into any issues with the install, I suggest you use these instructions to clear out your local maven repository.  As a caution, this will force maven to re-download a great number of files
 
 `mvn -f pom-startWar.xml dependency:purge-local-repository`
