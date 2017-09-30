@@ -55,13 +55,13 @@ Three windows are required for each test -- one for the db, war, and load genera
 
 The program [tmux](https://tmux.github.io/) is real helpful for working with multiple windows.
 Here is a screencast using a few tmux windows to run "init.sh" -- only need to run this once.  Running init.sh multiple times will just rebuild the db from scratch.
-![testing](http://recordit.co/iEMpbBUfQ0)
 
-Screencast using a few tmux windows to launch test 01a:
-![Running init.sh](http://recordit.co/m3wAJt56UH)
+Screencasts:
+* [Running init.sh](http://recordit.co/m3wAJt56UH).  (Screencast using a few tmux windows to run init.sh)
+* [Launch test 01a](http://recordit.co/O4SvWFoX9z).  (Screencast to launch test 01a)
 
-Another screencast to launch test 01a:
-![Launch test 01a](http://recordit.co/O4SvWFoX9z)
+
+
 
 
 
