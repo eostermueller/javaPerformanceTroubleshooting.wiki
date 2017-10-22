@@ -30,7 +30,7 @@ Before running a test, you will need to install a few dependencies and run a sin
 
 This will take 5-10 minutes to populate the 1gb db.
 This screencast shows the first 30 seconds:
-![Running init.sh](http://recordit.co/m3wAJt56UH)
+![Running init.sh](https://s3.amazonaws.com/img0.recordit.co/m3wAJt56UH.mp4?AWSAccessKeyId=AKIAINSRFOQXTN4DT46A&Expires=1508684917&Signature=ooCWlmqQfYqBUpdLqEqxHM%2FFOoo%3D)
 
 When the script is finished, you will see this:
 
